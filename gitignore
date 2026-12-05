@@ -1,5 +1,0 @@
-__pycache__/
-*.pyc
-.venv/
-solar_data.db
-.streamlit/secrets.toml
